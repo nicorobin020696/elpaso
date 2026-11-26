@@ -1,0 +1,10 @@
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/epfr_core.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/epfr_inventory.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/epfr_tests.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/test.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/edit_cache.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/rebuild_cache.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/list_install_components.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/install.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/install/local.dir
+C:/Users/unit/Documents/Ivann/El Paso/epfr-inventory-demo(2)/epfr-inventory/build/CMakeFiles/install/strip.dir
